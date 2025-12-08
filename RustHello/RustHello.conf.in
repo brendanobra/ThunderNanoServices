@@ -1,0 +1,9 @@
+{
+  "callsign": "RustHello",
+  "classname": "RustHello",
+  "locator": "${MODULE_NAME}",
+  "autostart": "${PLUGIN_RUSTHELLO_STARTMODE}",
+  "configuration": {
+  }
+}
+
